@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://bnox6xdmrgmky"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bnox6xdmrgmky"]
 
 [ext_resource type="Material" uid="uid://b3apwaft8hldq" path="res://mOutlineMaterial.tres" id="1_jexdi"]
 [ext_resource type="Shader" uid="uid://dh22vh8mie7np" path="res://comicShader_Simple.tres" id="2_jexdi"]
@@ -7,13 +7,13 @@
 render_priority = 0
 next_pass = ExtResource("1_jexdi")
 shader = ExtResource("2_jexdi")
-shader_parameter/Light_Direction_X = 0.0
-shader_parameter/Light_Direction_Y = 0.0
-shader_parameter/Light_Direction_Z = 0.0
-shader_parameter/Between_Transfer = 0.205
-shader_parameter/Between_Size = 0.433
-shader_parameter/Source_Between = Color(1, 0.9, 0, 1)
-shader_parameter/Source_Lit = Color(1, 1, 1, 1)
-shader_parameter/Source_Shaded = Color(1, 0.6, 0, 1)
-shader_parameter/FresnelPower = 2.665
-shader_parameter/RimLightColor = Color(0, 0.516074, 0.302816, 1)
+shader_parameter/Light_Direction_X2 = 0.0
+shader_parameter/Light_Direction_Y2 = 0.0
+shader_parameter/Light_Direction_Z2 = 0.0
+shader_parameter/Between_Transfer2 = 0.0
+shader_parameter/Between_Size2 = 0.2
+shader_parameter/Source_Between2 = Color(1, 0.98333335, 0, 1)
+shader_parameter/Source_Lit2 = Color(1, 1, 1, 1)
+shader_parameter/Source_Shaded2 = Color(1, 0.7166667, 0, 1)
+shader_parameter/FresnelPower2 = 3.0
+shader_parameter/RimLightColor2 = Color(2e-06, 0.32612, 0.322348, 1)

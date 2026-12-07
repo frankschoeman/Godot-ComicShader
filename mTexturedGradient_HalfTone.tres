@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=9 format=3 uid="uid://bs2msprikudrt"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bs2msprikudrt"]
 
 [ext_resource type="Material" uid="uid://b3apwaft8hldq" path="res://mOutlineMaterial.tres" id="1_12f82"]
 [ext_resource type="Shader" uid="uid://b8phtx0dk3jdb" path="res://comicShader_TGHalftone.tres" id="2_12f82"]
@@ -18,14 +18,13 @@ shader_parameter/Texture_Between = ExtResource("6_xtbsd")
 shader_parameter/Source_Between = Color(1, 1, 1, 1)
 shader_parameter/Texture_Shaded = ExtResource("8_2sjnh")
 shader_parameter/Source_Shaded = Color(1, 1, 1, 1)
-shader_parameter/Half_Tone_Tiling_Multiplier2 = -2.0
 shader_parameter/Half_Tone_UV_mix = 1.0
-shader_parameter/Half_Tone_Tiling_Multiplier = 0.8
+shader_parameter/Half_Tone_Tiling_Multiplier = 0.24
 shader_parameter/Half_Tone_Texture = ExtResource("5_wmc44")
 shader_parameter/Light_Direction_X = 0.0
 shader_parameter/Light_Direction_Y = 0.0
 shader_parameter/Light_Direction_Z = -0.205
-shader_parameter/Transfer = 1.325
+shader_parameter/Transfer = 0.755
 shader_parameter/Half_Tone_Mask = ExtResource("4_lnk8w")
 shader_parameter/Texture_Lit = ExtResource("7_kefsg")
 shader_parameter/Source_Lit = Color(1, 1, 1, 1)

@@ -26,9 +26,9 @@ source = 5
 [sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_2wwta"]
 parameter_name = "Source_Lit"
 default_value_enabled = true
+default_value = Color(0, 0, 0, 1)
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_mwu7k"]
-operator = 2
 
 [sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_qmu6d"]
 parameter_name = "Texture_Lit"
@@ -78,7 +78,7 @@ default_input_values = [0, Vector3(0, 0, 0), 1, Vector3(1, 2, 2)]
 operator = 1
 
 [sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_vulc0"]
-operator = 1
+operator = 2
 
 [sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_7sn33"]
 parameter_name = "FresnelPower"
@@ -176,9 +176,9 @@ function = 2
 
 [resource]
 nodes/fragment/0/position = Vector2(960, 340)
-nodes/light/0/position = Vector2(520, 540)
+nodes/light/0/position = Vector2(440, 960)
 nodes/light/2/node = SubResource("VisualShaderNodeInput_dmd0d")
-nodes/light/2/position = Vector2(-2660, 480)
+nodes/light/2/position = Vector2(-2786.6667, 293.33334)
 nodes/light/3/node = SubResource("VisualShaderNodeVectorOp_m286t")
 nodes/light/3/position = Vector2(-2580, 720)
 nodes/light/4/node = SubResource("VisualShaderNodeVectorOp_pjqi6")
@@ -194,7 +194,7 @@ nodes/light/8/position = Vector2(-1720, 800)
 nodes/light/9/node = SubResource("VisualShaderNodeVectorFunc_y3y3w")
 nodes/light/9/position = Vector2(-1720, 1180)
 nodes/light/10/node = SubResource("VisualShaderNodeVectorOp_lvjx8")
-nodes/light/10/position = Vector2(140, 620)
+nodes/light/10/position = Vector2(200, 660)
 nodes/light/11/node = SubResource("VisualShaderNodeColorParameter_5qd4w")
 nodes/light/11/position = Vector2(-2180, -440)
 nodes/light/12/node = SubResource("VisualShaderNodeTexture2DParameter_xrwh5")
@@ -204,9 +204,9 @@ nodes/light/13/position = Vector2(-1820, -580)
 nodes/light/14/node = SubResource("VisualShaderNodeVectorOp_u5nvv")
 nodes/light/14/position = Vector2(-1580, -380)
 nodes/light/15/node = SubResource("VisualShaderNodeTexture_86uv2")
-nodes/light/15/position = Vector2(-1560, -1060)
+nodes/light/15/position = Vector2(-1586.6666, -1093.3334)
 nodes/light/16/node = SubResource("VisualShaderNodeTexture_eayk4")
-nodes/light/16/position = Vector2(-1580, 100)
+nodes/light/16/position = Vector2(-1573.3334, 53.333332)
 nodes/light/17/node = SubResource("VisualShaderNodeColorParameter_2wwta")
 nodes/light/17/position = Vector2(-1840, -880)
 nodes/light/18/node = SubResource("VisualShaderNodeVectorOp_mwu7k")
@@ -216,7 +216,7 @@ nodes/light/19/position = Vector2(-2040, -1280)
 nodes/light/20/node = SubResource("VisualShaderNodeTexture2DParameter_n2xvd")
 nodes/light/20/position = Vector2(-1940, -160)
 nodes/light/21/node = SubResource("VisualShaderNodeColorParameter_uwrhd")
-nodes/light/21/position = Vector2(-2200, 80)
+nodes/light/21/position = Vector2(-2493.3333, -40)
 nodes/light/22/node = SubResource("VisualShaderNodeVectorOp_wa0hh")
 nodes/light/22/position = Vector2(-1300, 260)
 nodes/light/23/node = SubResource("VisualShaderNodeVectorOp_ylgys")
@@ -238,13 +238,13 @@ nodes/light/30/position = Vector2(-360, 960)
 nodes/light/31/node = SubResource("VisualShaderNodeFloatParameter_7sn33")
 nodes/light/31/position = Vector2(-1820, 1460)
 nodes/light/32/node = SubResource("VisualShaderNodeClamp_exr4f")
-nodes/light/32/position = Vector2(-160, 780)
+nodes/light/32/position = Vector2(-80, 820)
 nodes/light/33/node = SubResource("VisualShaderNodeVectorOp_edng5")
-nodes/light/33/position = Vector2(-560, 1260)
+nodes/light/33/position = Vector2(-600, 1240)
 nodes/light/34/node = SubResource("VisualShaderNodeFresnel_msero")
 nodes/light/34/position = Vector2(-1480, 1380)
 nodes/light/35/node = SubResource("VisualShaderNodeTexture_d6pf5")
-nodes/light/35/position = Vector2(-800, 720)
+nodes/light/35/position = Vector2(-920, 786.6667)
 nodes/light/36/node = SubResource("VisualShaderNodeVectorFunc_35sav")
 nodes/light/36/position = Vector2(-3320, 580)
 nodes/light/37/node = SubResource("VisualShaderNodeFloatParameter_8uhpq")
@@ -266,11 +266,11 @@ nodes/light/44/position = Vector2(-3280, 1280)
 nodes/light/46/node = SubResource("VisualShaderNodeFloatOp_5qd4w")
 nodes/light/46/position = Vector2(-1440, 1160)
 nodes/light/49/node = SubResource("VisualShaderNodeDotProduct_xrwh5")
-nodes/light/49/position = Vector2(-2000, 720)
+nodes/light/49/position = Vector2(-2040, 540)
 nodes/light/51/node = SubResource("VisualShaderNodeFloatParameter_5qd4w")
 nodes/light/51/position = Vector2(-2560, 1340)
 nodes/light/52/node = SubResource("VisualShaderNodeMix_xrwh5")
 nodes/light/52/position = Vector2(-2240, 880)
 nodes/light/53/node = SubResource("VisualShaderNodeIntConstant_lvjx8")
 nodes/light/53/position = Vector2(-2540, 1140)
-nodes/light/connections = PackedInt32Array(4, 0, 3, 0, 8, 0, 7, 2, 5, 0, 3, 1, 12, 0, 13, 2, 13, 0, 14, 0, 11, 0, 14, 1, 19, 0, 15, 2, 15, 0, 18, 0, 20, 0, 16, 2, 16, 0, 22, 0, 17, 0, 18, 1, 21, 0, 22, 1, 14, 0, 24, 0, 18, 0, 25, 0, 7, 1, 25, 1, 22, 0, 23, 0, 7, 3, 23, 1, 26, 0, 5, 1, 27, 0, 28, 0, 23, 0, 28, 1, 28, 0, 10, 0, 31, 0, 34, 3, 29, 0, 33, 1, 30, 0, 32, 0, 35, 4, 33, 0, 8, 0, 35, 2, 37, 0, 38, 2, 6, 1, 38, 0, 36, 0, 38, 1, 38, 0, 4, 0, 39, 0, 40, 2, 41, 0, 40, 1, 6, 1, 36, 0, 6, 2, 41, 0, 6, 2, 40, 0, 40, 0, 4, 1, 42, 0, 44, 2, 43, 0, 44, 1, 6, 3, 43, 0, 6, 3, 44, 0, 44, 0, 5, 0, 34, 0, 35, 0, 32, 0, 10, 1, 33, 0, 30, 0, 9, 0, 46, 0, 2, 0, 49, 0, 51, 0, 52, 2, 3, 0, 52, 1, 52, 0, 49, 1, 7, 2, 24, 1, 49, 0, 7, 0, 24, 0, 27, 1, 25, 0, 27, 0, 53, 0, 52, 0, 10, 0, 0, 0, 49, 0, 9, 0, 46, 0, 30, 1)
+nodes/light/connections = PackedInt32Array(4, 0, 3, 0, 8, 0, 7, 2, 5, 0, 3, 1, 12, 0, 13, 2, 13, 0, 14, 0, 19, 0, 15, 2, 15, 0, 18, 0, 20, 0, 16, 2, 16, 0, 22, 0, 17, 0, 18, 1, 21, 0, 22, 1, 14, 0, 24, 0, 7, 1, 25, 1, 7, 3, 23, 1, 26, 0, 5, 1, 27, 0, 28, 0, 23, 0, 28, 1, 28, 0, 10, 0, 31, 0, 34, 3, 29, 0, 33, 1, 30, 0, 32, 0, 8, 0, 35, 2, 37, 0, 38, 2, 6, 1, 38, 0, 36, 0, 38, 1, 38, 0, 4, 0, 39, 0, 40, 2, 41, 0, 40, 1, 6, 1, 36, 0, 6, 2, 41, 0, 6, 2, 40, 0, 40, 0, 4, 1, 42, 0, 44, 2, 43, 0, 44, 1, 6, 3, 43, 0, 6, 3, 44, 0, 44, 0, 5, 0, 34, 0, 35, 0, 32, 0, 10, 1, 33, 0, 30, 0, 9, 0, 46, 0, 7, 2, 24, 1, 24, 0, 27, 1, 25, 0, 27, 0, 46, 0, 30, 1, 18, 0, 25, 0, 22, 0, 23, 0, 21, 0, 14, 1, 51, 0, 52, 2, 3, 0, 52, 1, 53, 0, 52, 0, 52, 0, 49, 1, 2, 0, 49, 0, 3, 0, 7, 0, 3, 0, 9, 0, 35, 4, 33, 0, 10, 0, 0, 0)
